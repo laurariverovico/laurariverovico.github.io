@@ -102,6 +102,18 @@ footer{text-align:center;font-size:.8rem;letter-spacing:.14em;text-transform:upp
 .menu a:focus-visible{outline:2px solid var(--arena);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){.menu,.menu.visible{transition:none}}
 
+/* ===== TFM ===== */
+.tfm{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:28px;align-items:center}
+.tfm figure{margin:0;border:1px solid var(--cafe);background:#fff;line-height:0}
+.tfm img{display:block;width:100%;height:auto}
+.tfm h3{font-size:1.1rem;margin-bottom:10px}
+.tfm .tfm-descr{margin:0 0 16px;font-size:.95rem;color:#5a4a3c}
+.tfm-enlace{display:inline-block;font-weight:600;text-decoration:none}
+.tfm-enlace span:first-child{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.tfm-enlace:hover{color:var(--cobre)}
+.tfm-enlace:focus-visible{outline:2px solid var(--cobre);outline-offset:4px}
+.solo-lectores{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 /* ===== Foto ampliada ===== */
 dialog{border:1px solid var(--cafe);padding:0;background:var(--crudo);max-width:min(92vw,1100px)}
 dialog::backdrop{background:rgba(36,29,23,.88)}
@@ -122,6 +134,7 @@ dialog .cuenta{font:600 .8rem Arial,sans-serif;letter-spacing:.1em;font-style:no
   .contacto .rotulo{display:none}
   .contacto .enlaces{margin-top:8px}
   .c8,.c4{grid-column:span 12}
+  .tfm{grid-template-columns:1fr;gap:18px}
   .celda,.barra{padding:20px}
   .menu-in{padding:10px 20px}
   .menu-nombre{font-size:.85rem;letter-spacing:.05em}
