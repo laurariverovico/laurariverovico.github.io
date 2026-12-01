@@ -49,8 +49,8 @@ p{margin:0 0 .8em}
 .barra{background:var(--cafe);color:var(--crudo);padding:10px 26px}
 
 /* ===== Trabajos ===== */
-.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:28px}
-.obra{background:var(--crudo);display:flex;flex-direction:column;border:1px solid var(--cafe);box-shadow:5px 5px 0 var(--arena)}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:22px 0 28px}
+.obra{background:var(--crudo);display:flex;flex-direction:column;border:1px solid var(--cafe)}
 .obra a.foto{display:block;line-height:0;overflow:hidden;background:var(--cafe)}
 .obra img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:var(--pos,center 35%);transition:transform .5s,opacity .3s}
 .obra a.foto:hover img{transform:scale(1.03);opacity:.9}
@@ -132,4 +132,4 @@ dialog .cuenta{font:600 .8rem Arial,sans-serif;letter-spacing:.1em;font-style:no
   tr{border-top:1px solid var(--cafe)}tr:first-child{border-top:0}
   th,td{border-top:0}
 }
-@media (max-width:520px){.galeria{grid-template-columns:1fr;gap:30px}}
+@media (max-width:520px){.galeria{grid-template-columns:1fr;gap:30px;margin-top:30px}}
